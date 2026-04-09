@@ -56,4 +56,47 @@ User read the complete paper. Created comprehensive wiki with 16 pages covering 
 
 **Status**: Wiki is complete and comprehensive. Ready for exploration and queries.
 
+## [2026-04-09] ingest | APP FND Toolkit - SAP AI Agents Training
+
+Ingested SAP Application Foundation training course documentation.
+
+**Source**: APP FND Toolkit.md
+
+**Pages created**:
+- `methods/app-fnd-toolkit.md` - Complete training course breakdown (6 modules)
+- `concepts/a2a-protocol.md` - Agent-to-Agent protocol
+- `concepts/sap-ai-core.md` - SAP AI Core service
+- `concepts/mcp-integration.md` - Model Context Protocol for skills
+
+**Key topics covered**:
+- AI Agents concepts and architecture
+- SAP Application Foundation overview
+- Development environment setup (VS Code, Cline, AI Core)
+- SAP Cloud SDK for Python
+- Agent creation from templates
+- A2A protocol and MCP integration
+- CI/CD deployment and monitoring
+- Langfuse observability
+
+**Total wiki pages**: 20
+
+## [2026-04-09] ingest | APP FND Toolkit - Debugging and Tracing
+
+Ingested debugging documentation for SAP Application Foundation agents.
+
+**Source**: APP FND Toolkit 1.md
+
+**Pages created**:
+- `methods/agent-debugging.md` - Complete debugging guide
+
+**Key topics covered**:
+- Debug logging setup in Python
+- Finding pods in Kyma cluster
+- kubectl download and configuration
+- Viewing logs via UI (Kyma Dashboard)
+- Viewing logs via CLI (kubectl)
+- Advanced debugging (exec, port-forward, log aggregation)
+
+**Total wiki pages**: 21
+
 ---
