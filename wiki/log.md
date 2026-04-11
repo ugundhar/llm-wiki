@@ -99,4 +99,72 @@ Ingested debugging documentation for SAP Application Foundation agents.
 
 **Total wiki pages**: 21
 
+## [2026-04-11] ingest | APP FND Toolkit - MCP Hub Integration
+
+Ingested MCP Hub documentation covering no-code MCP Server creation from APIs.
+
+**Source**: APP FND Toolkit 2.md
+
+**Pages created**:
+- `concepts/mcp-hub.md` - No-code platform for MCP Servers from OData/REST APIs
+
+**Key topics covered**:
+- MCP Hub architecture (Agent → Destination → MCP Hub → APIs)
+- Benefits: automatic discovery, build once use everywhere, no-code toggles
+- Supported sources: OData (auto-parse), OpenAPI (upload spec), existing MCP Servers (coming soon)
+- Problem solved: tight coupling, duplicated effort, manual tool definitions, slow iteration
+- Prerequisites: BTP subscription, certificates, destinations, service instances
+- Setup steps: subscription, certificate upload, destination configuration
+- Integration approaches: manual development vs vibe coding
+
+**Total wiki pages**: 22
+
+## [2026-04-11] ingest | APP FND Toolkit - Document Grounding
+
+Ingested Document Grounding documentation covering RAG capabilities via SAP AI Core.
+
+**Source**: APP FND Toolkit 3.md
+
+**Pages created**:
+- `concepts/document-grounding.md` - RAG through SAP AI Core Orchestration Service
+
+**Key topics covered**:
+- Document Grounding enables RAG without managing vector stores directly
+- LiteLLM unified API for vector stores, Help Center, Enterprise Search
+- Interim solution notice: multitenancy/security limitations, ADM-based solution coming
+- RAG complexity warning: understand technique before integrating
+- Installation: SAP-contributed LiteLLM branch (draft version)
+- Knowledge base preparation: data pipeline or direct Vector API
+- Usage examples: LiteLLM and LangChain with grounding parameter
+- Placeholder syntax: `{{?user_query}}` and `{{?grounding_response}}`
+
+**Total wiki pages**: 23
+
+## [2026-04-11] ingest | APP FND Toolkit - Using Destinations
+
+Ingested Destinations documentation covering BTP connectivity for agents.
+
+**Source**: APP FND Toolkit 4.md
+
+**Pages created**:
+- `concepts/btp-destinations.md` - Configuration objects for external service connections
+- `concepts/transparent-proxy.md` - Routing requests through connectivity proxy for on-premise systems
+- `concepts/principal-propagation.md` - Forwarding user identity to downstream services
+
+**Key topics covered**:
+- Destinations: store connection details and credentials for external services
+- Configuration: authentication types (OAuth2, Basic Auth), proxy types (Internet, OnPremise)
+- Naming conventions: lowercase, dashes, max 32 chars
+- SDK usage: create_client, get_destination, V1 Admin API vs V2 Runtime API
+- Transparent Proxy: SDK support for on-premise connectivity via Cloud Connector
+  - Client-level, explicit, per-request configuration options
+  - TransparentProxyDestination structure (url, headers)
+  - Cloud-only (not available locally)
+- Principal Propagation: two approaches
+  - Internet (OAuth2JWTBearer): automatic token exchange via Destination Service V2 API
+  - On-Premise (PrincipalPropagation): manual header setting with Transparent Proxy
+- Agent Identity: alternative to principal propagation (agent uses own identity)
+
+**Total wiki pages**: 26
+
 ---

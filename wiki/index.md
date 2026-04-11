@@ -42,6 +42,11 @@ Last updated: 2026-04-09
 - [[concepts/a2a-protocol.md]] - Agent-to-Agent communication protocol [2026-04-09]
 - [[concepts/sap-ai-core.md]] - SAP's managed AI/ML service [2026-04-09]
 - [[concepts/mcp-integration.md]] - Model Context Protocol for agent skills [2026-04-09]
+- [[concepts/mcp-hub.md]] - No-code platform for creating MCP Servers from APIs [2026-04-11]
+- [[concepts/document-grounding.md]] - RAG via SAP AI Core Orchestration Service [2026-04-11]
+- [[concepts/btp-destinations.md]] - Configuration objects for external service connections [2026-04-11]
+- [[concepts/transparent-proxy.md]] - Routing requests through connectivity proxy for on-premise [2026-04-11]
+- [[concepts/principal-propagation.md]] - Forwarding user identity to downstream services [2026-04-11]
 
 ### Methods
 - [[methods/app-fnd-toolkit.md]] - Complete training course for building AI agents on SAP [2026-04-09]
@@ -49,8 +54,11 @@ Last updated: 2026-04-09
 
 ---
 
-**Total pages**: 21 (plus this index)
-**Sources ingested**: 3
+**Total pages**: 26 (plus this index)
+**Sources ingested**: 6
 - Attention Is All You Need (Transformer paper)
 - APP FND Toolkit (SAP AI Agents training)
 - APP FND Toolkit - Debugging/Tracing
+- APP FND Toolkit - MCP Hub Integration
+- APP FND Toolkit - Document Grounding
+- APP FND Toolkit - Using Destinations
