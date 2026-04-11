@@ -1,6 +1,8 @@
-# Agent Debugging and Tracing
+# Agent Debugging
 
-**Source**: [APP FND Agent Documentation - Debugging](https://pages.github.tools.sap/application-foundation/agent-documentation/#debugging)
+**Type**: Method / Development Practice  
+**Domain**: SAP AI Agents  
+**Source**: APP FND Toolkit 1, 6 (§Debugging / Tracing)
 
 ---
 

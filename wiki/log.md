@@ -167,4 +167,98 @@ Ingested Destinations documentation covering BTP connectivity for agents.
 
 **Total wiki pages**: 26
 
+## [2026-04-11] ingest | APP FND Toolkit 5-9 - Telemetry, Testing, and SDK
+
+Ingested five sources covering observability, testing workflows, and SDK migration.
+
+**Sources**: APP FND Toolkit 5-9.md
+
+**Pages created**:
+- `concepts/agent-telemetry.md` - Monitoring with traces (available), metrics/logs (coming soon), OctoRoute
+- `concepts/app-fnd-sdk.md` - SAP Cloud SDK for Python (now open source on PyPI)
+- `methods/local-agent-testing.md` - Running agents locally with simplified setup (no Artifactory)
+- `methods/testing-remote-agents.md` - Testing deployed agents using A2A protocol
+
+**Pages updated**:
+- `methods/agent-debugging.md` - Updated source references (APP FND Toolkit 1, 6)
+
+**Key topics covered**:
+
+**Telemetry (5)**:
+- Three pillars: traces (available), metrics (coming soon), logs (coming soon)
+- Auto-instrumentation for AI models
+- Context overlay for enriching spans with custom attributes
+- OctoRoute: centralized telemetry producer
+- Direct OTEL integration via OTEL_EXPORTER_OTLP_ENDPOINT
+
+**Debugging (6)**:
+- Detailed logging best practices and log levels
+- Finding pods in Kyma cluster
+- kubectl download and configuration
+- Viewing logs via UI (Kyma Dashboard) and CLI
+- Advanced debugging: exec, port-forward, log aggregation
+
+**Testing Remote Agents (7)**:
+- sap-agent-test-remote skill (automated)
+- Manual testing: OAuth2 token + curl with A2A protocol
+- Response verification and troubleshooting
+
+**Local Testing (8)**:
+- sap-agent-run-local skill (automated)
+- Simplified manual setup with open source SDK (no Artifactory)
+- Environment configuration (.env.local)
+- Testing checklist: descriptor, message sending, logs
+
+**AppFND SDK (9)**:
+- SDK now open source on PyPI (sap-cloud-sdk)
+- Migration guide: automated (via skill) vs manual
+- Import path changes: application_foundation_sdk_python → sap_cloud_sdk
+- Contributing: public repo vs internal mirror (staging only)
+- Full backward compatibility
+
+**Total wiki pages**: 30
+
+## [2026-04-11] ingest | APP FND Toolkit 10-12 - Training Course, Dev Setup, Onboarding
+
+Ingested three sources covering training course structure, development environment, and runtime onboarding.
+
+**Sources**: APP FND Toolkit 10-12.md
+
+**Pages created**:
+- `methods/dev-environment-setup.md` - VS Code, Cline extension, SAP AI Core API configuration
+- `methods/runtime-onboarding.md` - GitHub org access, IAS activation, BTP infrastructure setup
+
+**Pages updated**:
+- `methods/app-fnd-toolkit.md` - Added APP FND Toolkit 10 as source reference
+
+**Key topics covered**:
+
+**Training Course Overview (10)**:
+- 6 modules, ~2 hours, self-paced videos
+- Module 1: AI Agents concepts, A2A protocol, APP FND overview (18 min)
+- Module 2: Onboarding and dev environment setup (13 min)
+- Module 3: SDK overview and migration (14 min)
+- Module 4: Creating agents from template, skills/capabilities (14 min)
+- Module 5: Testing and local development (no videos listed)
+- Module 6: CI/CD, deployment, monitoring with Langfuse (20 min)
+
+**Development Environment Setup (11)**:
+- VS Code installation (Windows with WSL recommended, macOS with Homebrew)
+- Cline extension setup via VS Code Marketplace
+- SAP AI Core API configuration in Cline
+- How to get credentials from BTP Cockpit (admin only)
+- Regional configurations: US East (Virginia), Europe (Frankfurt)
+- Security best practices: no commits, rotate credentials, env-specific keys
+- Recommended terminal settings for Cline
+
+**Runtime Onboarding (12)**:
+- GitHub organization access: request to be added to `app-fnd` team
+- IAS email activation critical step (must set password)
+- Administrator setup: create `app-fnd` team, install GitHub app
+- GitHub app installation triggers automatic BTP provisioning
+- What you get: BTP infrastructure, Kyma cluster, monitoring, team access
+- Common issues: IAS email not received, Kyma access, GitHub app failures
+
+**Total wiki pages**: 32
+
 ---

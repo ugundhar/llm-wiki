@@ -1,6 +1,9 @@
 # APP FND Toolkit - Code-based AI Agents
 
-**Source**: [SAP Application Foundation Agent Documentation](https://pages.github.tools.sap/application-foundation/agent-documentation/#training)
+**Source**: [SAP Application Foundation Agent Documentation](https://pages.github.tools.sap/application-foundation/agent-documentation/#training)  
+**Type**: Method / Training Course  
+**Domain**: SAP AI Agents  
+**Source Files**: APP FND Toolkit.md, APP FND Toolkit 10.md
 
 ---
 
@@ -8,7 +11,7 @@
 
 A comprehensive training course for building, deploying, and operating **AI agents on SAP Application Foundation**. The course covers foundational concepts to production-ready implementations.
 
-**Total Time**: ~2 hours (self-paced, on-demand videos)
+📚 **Total Time**: ~2 hours (self-paced, on-demand videos)
 
 ---
 

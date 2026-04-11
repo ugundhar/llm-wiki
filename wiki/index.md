@@ -47,18 +47,32 @@ Last updated: 2026-04-09
 - [[concepts/btp-destinations.md]] - Configuration objects for external service connections [2026-04-11]
 - [[concepts/transparent-proxy.md]] - Routing requests through connectivity proxy for on-premise [2026-04-11]
 - [[concepts/principal-propagation.md]] - Forwarding user identity to downstream services [2026-04-11]
+- [[concepts/agent-telemetry.md]] - Monitoring with traces, metrics, and logs via OctoRoute [2026-04-11]
+- [[concepts/app-fnd-sdk.md]] - SAP Cloud SDK for Python (open source) [2026-04-11]
 
 ### Methods
-- [[methods/app-fnd-toolkit.md]] - Complete training course for building AI agents on SAP [2026-04-09]
-- [[methods/agent-debugging.md]] - Debugging and tracing agents in Kyma cluster [2026-04-09]
+- [[methods/app-fnd-toolkit.md]] - Complete training course for building AI agents on SAP [2026-04-09, 2026-04-11]
+- [[methods/agent-debugging.md]] - Debugging and tracing agents in Kyma cluster [2026-04-09, 2026-04-11]
+- [[methods/local-agent-testing.md]] - Running and testing agents locally [2026-04-11]
+- [[methods/testing-remote-agents.md]] - Testing deployed agents with A2A protocol [2026-04-11]
+- [[methods/dev-environment-setup.md]] - VS Code, Cline, and SAP AI Core configuration [2026-04-11]
+- [[methods/runtime-onboarding.md]] - GitHub organization and BTP infrastructure setup [2026-04-11]
 
 ---
 
-**Total pages**: 26 (plus this index)
-**Sources ingested**: 6
+**Total pages**: 32 (plus this index)
+**Sources ingested**: 13
 - Attention Is All You Need (Transformer paper)
 - APP FND Toolkit (SAP AI Agents training)
-- APP FND Toolkit - Debugging/Tracing
-- APP FND Toolkit - MCP Hub Integration
-- APP FND Toolkit - Document Grounding
-- APP FND Toolkit - Using Destinations
+- APP FND Toolkit 1 - Debugging/Tracing
+- APP FND Toolkit 2 - MCP Hub Integration
+- APP FND Toolkit 3 - Document Grounding
+- APP FND Toolkit 4 - Using Destinations
+- APP FND Toolkit 5 - Telemetry
+- APP FND Toolkit 6 - Debugging/Tracing (detailed)
+- APP FND Toolkit 7 - Test Remote Agent
+- APP FND Toolkit 8 - Run Locally
+- APP FND Toolkit 9 - AppFND SDK
+- APP FND Toolkit 10 - Training Course (module overview)
+- APP FND Toolkit 11 - Development Environment Setup
+- APP FND Toolkit 12 - Runtime Onboarding
